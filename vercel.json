@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "echo 'No build needed'",
+  "functions": {
+    "api/index.js": { "maxDuration": 300, "memory": 1024 },
+    "api/tts.js": { "maxDuration": 60 },
+    "api/llm.js": { "maxDuration": 120 },
+    "api/image.js": { "maxDuration": 90 },
+    "api/motion.js": { "maxDuration": 300 }
+  },
+}
